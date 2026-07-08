@@ -1,0 +1,25 @@
+project_id = "keehpvujyihytstntttq"
+
+[functions.generate-report]
+verify_jwt = true
+
+[functions.task-reminder]
+verify_jwt = false
+
+[functions.manage-faculty]
+verify_jwt = false
+
+[functions.manage-hod]
+verify_jwt = false
+
+[functions.manage-tasks]
+verify_jwt = false
+
+[functions.task-proofs]
+verify_jwt = false
+
+[functions.manage-hod-tasks]
+verify_jwt = false
+
+[functions.manage-students]
+verify_jwt = false
